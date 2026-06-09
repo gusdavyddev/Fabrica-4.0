@@ -1,0 +1,30 @@
+{
+  "reator_telemetria": {
+    "topico": "fabrica/quimica/reator/05/telemetria",
+    "payload": {
+      "reator_id": 5,
+      "nivel_percentual": 18.5,
+      "status_alerta": "critico",
+      "peso_material_restante_kg": 420,
+      "posicao_x_y": [26.0, 6.0]
+    }
+  },
+  "grua_telemetria": {
+    "topico": "fabrica/quimica/grua/telemetria",
+    "payload": {
+      "grua_status": "carregando",
+      "posicao_atual_x_y": [12.5, 4.2],
+      "reator_mais_proximo": 2,
+      "reator_destino": 5,
+      "peso_na_balanca_kg": 1500
+    }
+  },
+  "grua_comando": {
+    "topico": "fabrica/quimica/grua/comando",
+    "payload": {
+      "acao": "alimentar_reator",
+      "destino_reator": 5,
+      "quantidade_solicitada_kg": 1200
+    }
+  }
+}

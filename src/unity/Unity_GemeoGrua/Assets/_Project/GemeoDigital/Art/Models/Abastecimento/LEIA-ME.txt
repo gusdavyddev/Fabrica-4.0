@@ -1,0 +1,17 @@
+# Pilha de metal — pontos de abastecimento
+
+## Formato GLTF (Sketchfab)
+
+O zip do Sketchfab costuma trazer `scene.gltf` + `scene.bin` + `textures/`.
+
+1. Coloque o zip como `scrap_metal.zip` nesta pasta
+2. No Unity: **Gêmeo Digital → 6. Extrair zip e aplicar pilha nos pontos de abastecimento**
+
+Ou extraia manualmente para `ScrapMetal/scene.gltf`.
+
+## Modelo atual
+
+- **Scrap Metal** por Skipperino (Sketchfab, CC BY 4.0)
+- Arquivos em `ScrapMetal/`
+
+Créditos: `Docs/CREDITOS_3D.md`

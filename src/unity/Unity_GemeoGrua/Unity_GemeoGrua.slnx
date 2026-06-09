@@ -1,0 +1,4 @@
+﻿<Solution>
+  <Project Path="GemeoDigital.csproj" />
+  <Project Path="GemeoDigital.Editor.csproj" />
+</Solution>

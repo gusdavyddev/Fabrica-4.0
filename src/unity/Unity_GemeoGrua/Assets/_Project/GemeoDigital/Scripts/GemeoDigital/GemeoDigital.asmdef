@@ -1,0 +1,17 @@
+{
+    "name": "GemeoDigital",
+    "rootNamespace": "GemeoDigital",
+    "references": [
+        "Newtonsoft.Json",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

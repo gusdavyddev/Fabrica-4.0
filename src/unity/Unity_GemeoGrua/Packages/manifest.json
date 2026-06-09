@@ -1,0 +1,31 @@
+{
+  "scopedRegistries": [
+    {
+      "name": "Meta",
+      "url": "https://npm.developer.oculus.com/",
+      "scopes": [
+        "com.meta"
+      ]
+    }
+  ],
+  "dependencies": {
+    "com.unity.cloud.gltfast": "6.0.1",
+    "com.unity.collab-proxy": "2.12.4",
+    "com.unity.feature.development": "1.0.2",
+    "com.unity.inputsystem": "1.19.0",
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.timeline": "1.8.12",
+    "com.unity.ugui": "2.0.0",
+    "com.unity.xr.core-utils": "2.6.0",
+    "com.unity.xr.management": "4.4.0",
+    "com.unity.xr.oculus": "4.2.0",
+    "com.unity.xr.openxr": "1.16.1",
+    "com.unity.modules.androidjni": "1.0.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.ui": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0"
+  }
+}
