@@ -77,6 +77,7 @@ No modo desktop:
 - `Shift`: correr.
 - `Esc`: liberar o cursor.
 - Clique na Game View para capturar o cursor novamente.
+- `Tab`: Menu
 
 ## Como rodar a simulacao MQTT
 
